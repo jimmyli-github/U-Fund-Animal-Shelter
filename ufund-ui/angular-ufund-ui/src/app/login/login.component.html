@@ -1,0 +1,21 @@
+<div class="full-background">
+  <h1 class="title-container">U-Fund Animal Shelter</h1>
+  <div class="login-container">
+    <div class = "info-box">
+      <p>Welcome to our U-Fund Animal Shelter! We support the lives of every animal and help provide them with food, warmth, and love. Feel free to support our cause!</p>
+    </div>
+    <h2>Login</h2>
+    <form (ngSubmit)="login()">
+      <div>
+        <label for="username">Username:</label>
+        <input type="text" id="username" [(ngModel)]="username" name="username" required>
+      </div>
+      <div>
+        <label for="password">Password:</label>
+        <input type="password" id="password" [(ngModel)]="password" name="password" required>
+      </div>
+      <div *ngIf="errorMessage" class="error-message">{{ errorMessage }}</div>
+      <button type="submit">Login</button>
+    </form>
+  </div>
+</div>
